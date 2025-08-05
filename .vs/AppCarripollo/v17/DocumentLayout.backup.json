@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\tp2\\AppCarripollo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|c:\\tp2\\appcarripollo\\initfront\\initfront.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\initfront.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A126A186-A338-4663-A999-3CC08A834C28}|CapaEF\\CapaEF.csproj|c:\\tp2\\appcarripollo\\capaef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A126A186-A338-4663-A999-3CC08A834C28}|CapaEF\\CapaEF.csproj|solutionrelative:capaef\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|c:\\tp2\\appcarripollo\\initfront\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\tp2\\AppCarripollo\\migraciones.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:migraciones.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A126A186-A338-4663-A999-3CC08A834C28}|CapaEF\\CapaEF.csproj|c:\\tp2\\appcarripollo\\capaef\\migrations\\20250805002306_v.01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A126A186-A338-4663-A999-3CC08A834C28}|CapaEF\\CapaEF.csproj|solutionrelative:capaef\\migrations\\20250805002306_v.01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|c:\\tp2\\appcarripollo\\initfront\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|c:\\tp2\\appcarripollo\\initfront\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|C:\\tp2\\AppCarripollo\\initfront\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|c:\\tp2\\appcarripollo\\initfront\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1F0C4AC2-FC26-4F1E-A845-225E9EAEF094}|InitFront\\InitFront.csproj|solutionrelative:initfront\\reportesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\tp2\\AppCarripollo\\migraciones.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:migraciones.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\CapaEF\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CapaEF\\AppDbContext.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\CapaEF\\AppDbContext.cs",
+              "RelativeToolTip": "CapaEF\\AppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:48:40.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\App.config",
+              "RelativeDocumentMoniker": "InitFront\\App.config",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\App.config",
+              "RelativeToolTip": "InitFront\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-05T00:47:34.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "migraciones.sql ",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\migraciones.sql",
+              "RelativeDocumentMoniker": "migraciones.sql",
+              "ToolTip": "migraciones.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-05T00:27:58.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250805002306_v.01.cs",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\CapaEF\\Migrations\\20250805002306_v.01.cs",
+              "RelativeDocumentMoniker": "CapaEF\\Migrations\\20250805002306_v.01.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\CapaEF\\Migrations\\20250805002306_v.01.cs",
+              "RelativeToolTip": "CapaEF\\Migrations\\20250805002306_v.01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T00:23:08.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InitFront",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\InitFront.csproj",
+              "RelativeDocumentMoniker": "InitFront\\InitFront.csproj",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\InitFront.csproj",
+              "RelativeToolTip": "InitFront\\InitFront.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-05T00:14:12.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ReportesForm.cs",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\ReportesForm.cs",
+              "RelativeDocumentMoniker": "InitFront\\ReportesForm.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\ReportesForm.cs",
+              "RelativeToolTip": "InitFront\\ReportesForm.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAADwv7YAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T18:14:01.216Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportesForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\ReportesForm.cs",
+              "RelativeDocumentMoniker": "InitFront\\ReportesForm.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\ReportesForm.cs [Dise\u00F1o]",
+              "RelativeToolTip": "InitFront\\ReportesForm.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T17:57:52.557Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\Form1.cs",
+              "RelativeDocumentMoniker": "InitFront\\Form1.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\Form1.cs",
+              "RelativeToolTip": "InitFront\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T00:33:59.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\tp2\\AppCarripollo\\InitFront\\Form1.cs",
+              "RelativeDocumentMoniker": "InitFront\\Form1.cs",
+              "ToolTip": "C:\\tp2\\AppCarripollo\\InitFront\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "InitFront\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-01T16:38:57.686Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
